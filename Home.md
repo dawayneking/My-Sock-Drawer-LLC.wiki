@@ -5,6 +5,9 @@
 
 The My Sock Drawer, LLC Wiki Page will serve to show the progress that the company is making towards business and passion to the love of socks. I am using my background in engineering to accomplish my goal of providing a perfect sock, with stylish design, comfortability, and mental health in mind. Everyone deserves to feel good just as well as looking good.
 
+## About My Sock Drawer, LLC
+I have always had a passion for socks. My Sock Drawer, LLC is just that. A double entendre or wordplay to describe socks that I would keep in My Sock Drawer. The business came about from everyone jokingly wanting my socks, so I sold a few new identical pairs that I kept in My Sock Drawer. Even when I was down bad, and mentally not there, it always made me feel good when I received a compliment on my socks. Therefore, the mission of the company is "To Bring Joy And Happiness With The Creativity Through Socks."  In the future, I would love to be able to give socks to encourage mental health, and donate to charitable organizations including homeless shelters. Everyone deserves a pickmeup. 
+
 ## What are some of the major goals for the Github Page:
 - Being able to keep track of my progress and have it as open source for others that want to follow my progress as well.  
 - Being able to reference my own work in a single place, as I have been losing notes and valuable documents through life circumstances I have faced over the few years.  
@@ -13,9 +16,6 @@ The My Sock Drawer, LLC Wiki Page will serve to show the progress that the compa
   - I have a background engineering, but didn't finish college when I was a traditional student.
   - I haven't finished, and have been on and off; so I hope to finish someday, but you never stop learning and building upon skills from before.  
 - Make money from my personal business, My Sock Drawer, LLC., registered with the State of Florida on [SunBiz](https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=MYSOCKDRAWER%20L250000561400&aggregateId=flal-l25000056140-7a7278b1-c21f-431c-a028-19297c4df8aa&searchTerm=MYSOCKBROKER.COM%20LLC&listNameOrder=MYSOCKBROKERCOM%20L180000918470).
-## About My Sock Drawer, LLC
-I have always had a passion for socks. My Sock Drawer, LLC is just that. A double entendre or wordplay to describe socks that I would keep in My Sock Drawer. The business came about from everyone jokingly wanting my socks, so I sold a few new identical pairs that I kept in My Sock Drawer. Even when I was down bad, and mentally not there, it always made me feel good when I received a compliment on my socks. Therefore, the mission of the company is "To Bring Joy And Happiness With The Creativity Through Socks."  In the future, I would love to be able to give socks to encourage mental health, and donate to charitable organizations including homeless shelters. Everyone deserves a pickmeup. 
-
 ## Why Socks
 Most people don't understand the importance of a good quality sock. Socks provide the protection and comfort for shoes we wear everyday, but also functions to improve foot health, and control moisture from continuous use.
 
