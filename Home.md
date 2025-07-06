@@ -2,11 +2,35 @@
 
 [Store Website](https://0jqijz-vq.myshopify.com/)
 
+<img width="662" alt="Screenshot 2025-07-06 at 1 03 11 AM" src="https://github.com/user-attachments/assets/c6b4be30-c6ac-4b8c-a962-9030ff61d007" />
+
 
 The My Sock Drawer, LLC Wiki Page will serve to show the progress that the company is making towards business and passion to the love of socks. I am using my background in engineering to accomplish my goal of providing a perfect sock, with stylish design, comfortability, and mental health in mind. Everyone deserves to feel good just as well as looking good.
 
 ## About My Sock Drawer, LLC
 I have always had a passion for socks. My Sock Drawer, LLC is just that. A double entendre or wordplay to describe socks that I would keep in My Sock Drawer. The business came about from everyone jokingly wanting my socks, so I sold a few new identical pairs that I kept in My Sock Drawer. Even when I was down bad, and mentally not there, it always made me feel good when I received a compliment on my socks. Therefore, the mission of the company is "To Bring Joy And Happiness With The Creativity Through Socks."  In the future, I would love to be able to give socks to encourage mental health, and donate to charitable organizations including homeless shelters. Everyone deserves a pickmeup. 
+
+<img width="453" alt="Screenshot 2025-07-06 at 11 36 04 AM" src="https://github.com/user-attachments/assets/4e8bbbde-2495-434d-b382-c4385e69cf2d" />
+
+<img width="453" alt="Screenshot 2025-07-06 at 11 35 51 AM" src="https://github.com/user-attachments/assets/fbb55352-2866-4398-8075-6324a11b99f8" />
+
+<img width="476" alt="Screenshot 2025-07-06 at 11 36 34 AM" src="https://github.com/user-attachments/assets/5a7e34ab-0ca1-4b27-8c4f-f2261ce18c7b" />
+
+<img width="390" alt="Screenshot 2025-07-06 at 11 36 59 AM" src="https://github.com/user-attachments/assets/0ee906f1-4e48-4cfc-b838-86b1e14589d0" />
+
+<img width="453" alt="Screenshot 2025-07-06 at 11 36 16 AM" src="https://github.com/user-attachments/assets/b1ce278f-c88c-4a87-8e3d-ad0c89e18aa4" />
+
+<img width="390" alt="Screenshot 2025-07-06 at 11 38 47 AM" src="https://github.com/user-attachments/assets/ede6c670-7aa1-451a-afe9-71dc248f0c54" />
+
+
+
+https://github.com/user-attachments/assets/377e39b8-430c-4dc5-a107-ec1a2934fd85
+
+
+
+
+
+
 
 ## What are some of the major goals for the Github Page:
 - Being able to keep track of my progress and have it as open source for others that want to follow my progress as well.  
