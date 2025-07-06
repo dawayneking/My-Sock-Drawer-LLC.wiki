@@ -16,7 +16,11 @@ I have always had a passion for socks. My Sock Drawer, LLC is just that. A doubl
 
 <img width="390" alt="Screenshot 2025-07-06 at 11 38 47 AM" src="https://github.com/user-attachments/assets/ede6c670-7aa1-451a-afe9-71dc248f0c54" />
 
+<img width="476" alt="Screenshot 2025-07-06 at 11 36 34 AM" src="https://github.com/user-attachments/assets/5a7e34ab-0ca1-4b27-8c4f-f2261ce18c7b" />
 
+<img width="390" alt="Screenshot 2025-07-06 at 11 36 59 AM" src="https://github.com/user-attachments/assets/0ee906f1-4e48-4cfc-b838-86b1e14589d0" />
+
+<img width="453" alt="Screenshot 2025-07-06 at 11 36 16 AM" src="https://github.com/user-attachments/assets/b1ce278f-c88c-4a87-8e3d-ad0c89e18aa4" />
 
 
 
