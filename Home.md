@@ -2,10 +2,18 @@
 
 [Store Website](https://0jqijz-vq.myshopify.com/)
 
-<img width="662" alt="Screenshot 2025-07-06 at 1 03 11 AM" src="https://github.com/user-attachments/assets/c6b4be30-c6ac-4b8c-a962-9030ff61d007" />
-
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/c6b4be30-c6ac-4b8c-a962-9030ff61d007" />
+</p>
 
 The My Sock Drawer, LLC Wiki Page will serve to show the progress that the company is making towards business and passion to the love of socks. I am using my background in engineering to accomplish my goal of providing a perfect sock, with stylish design, comfortability, and mental health in mind. Everyone deserves to feel good just as well as looking good.
+
+## About Me
+Hello, my name is Dawayne King, Founder/President of My Sock Drawer, LLC. I always loved bright and vibrant colors, but I started this company off the strength that it accidentally made money. When attempting to return to school, I was working a regular job after taking a leave of absence from [Florida A&M University (FAMU)](FAMU.edu). When attempting to enroll at [Florida International University (FIU)](FIU.edu), I had to pay the full tuition balance for whatever class I wanted to take out of pocket, as I was not eligible for financial aid. Naturally, I did what anyone would do when their back is against the wall. I hustled, in a good way. I started looking at what I liked and made me unique - in which people always asked me about my socks. Some people specifically told me they would buy socks from me, just to show support in returning back to college. My Sock Drawer, LLC was born out of luck. 
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/0ee906f1-4e48-4cfc-b838-86b1e14589d0" />
+</p>
 
 ## About My Sock Drawer, LLC
 I have always had a passion for socks. My Sock Drawer, LLC is just that. A double entendre or wordplay to describe socks that I would keep in My Sock Drawer. The business came about from everyone jokingly wanting my socks, so I sold a few new identical pairs that I kept in My Sock Drawer. Even when I was down bad, and mentally not there, it always made me feel good when I received a compliment on my socks. Therefore, the mission of the company is "To Bring Joy And Happiness With The Creativity Through Socks."  In the future, I would love to be able to give socks to encourage mental health, and donate to charitable organizations including homeless shelters. Everyone deserves a pickmeup. 
@@ -17,8 +25,6 @@ I have always had a passion for socks. My Sock Drawer, LLC is just that. A doubl
 <img width="390" alt="Screenshot 2025-07-06 at 11 38 47 AM" src="https://github.com/user-attachments/assets/ede6c670-7aa1-451a-afe9-71dc248f0c54" />
 
 <img width="476" alt="Screenshot 2025-07-06 at 11 36 34 AM" src="https://github.com/user-attachments/assets/5a7e34ab-0ca1-4b27-8c4f-f2261ce18c7b" />
-
-<img width="390" alt="Screenshot 2025-07-06 at 11 36 59 AM" src="https://github.com/user-attachments/assets/0ee906f1-4e48-4cfc-b838-86b1e14589d0" />
 
 <img width="453" alt="Screenshot 2025-07-06 at 11 36 16 AM" src="https://github.com/user-attachments/assets/b1ce278f-c88c-4a87-8e3d-ad0c89e18aa4" />
 
