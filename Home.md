@@ -15,7 +15,21 @@ Hello, my name is Dawayne King, Founder/President of My Sock Drawer, LLC. I alwa
   <img src="https://github.com/user-attachments/assets/0ee906f1-4e48-4cfc-b838-86b1e14589d0" />
 </p>
 
-To view my personal Github page and website, you can see me [here](https://dawayneking.github.io/Website/).
+To view my personal Github page and website, you can see me [here](https://dawayneking.github.io/Website/). It will take you on a story of my journey, and all the things I've done in the past professionally. 
+
+## Florida A&M University
+When I matriculated at FAMU, I was studying Mechanical Engineering at the FAMU-FSU College of Engineering. This is where I was able to refine my skills in technology and grow with other likeminded students attempting to further their skills. I was able to learn a plethora of subjects including Design using Computer Aided Design (CAD) and GD&T language, I was able to work on my mathematic programming and problem solving skills, and most notably - I was able to take my skills from the classroom into the workforce via internships. Besides working on campus as a higher level mathematics tutor, I was able to secure multiple internships including: 
+<br>
+<br>
+Sumter County Board of Commissioners as a Civil/Mechanical Engineer in Bushnell/Wildwood, FL
+<br>
+National Aerospace and Space Administration, Head Quarters (HQ) as a Information Technologist in Washington, DC
+<br>
+National Aerospace and Space Administration, Goddard Space Flight Center (GSFC) as a Mechanical Engineer in Greenbelt, MD
+<br>
+ACT House Fellow and Google For Startups Intern, a fellowship rewarded to six (6) students from my University in Tallahassee, FL
+<br>
+Apple as a Recycling Innovation Engineer, a remote internship based out of Austin, TX. 
 ## About My Sock Drawer, LLC
 I have always had a passion for socks. My Sock Drawer, LLC is just that. A double entendre or wordplay to describe socks that I would keep in My Sock Drawer. The business came about from everyone jokingly wanting my socks, so I sold a few new identical pairs that I kept in My Sock Drawer. Even when I was down bad, and mentally not there, it always made me feel good when I received a compliment on my socks. Therefore, the mission of the company is "To Bring Joy And Happiness With The Creativity Through Socks."  In the future, I would love to be able to give socks to encourage mental health, and donate to charitable organizations including homeless shelters. Everyone deserves a pickmeup. 
 
