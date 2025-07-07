@@ -15,6 +15,7 @@ Hello, my name is Dawayne King, Founder/President of My Sock Drawer, LLC. I alwa
   <img src="https://github.com/user-attachments/assets/0ee906f1-4e48-4cfc-b838-86b1e14589d0" />
 </p>
 
+To view my personal Github page and website, you can see me [here](https://dawayneking.github.io/Website/).
 ## About My Sock Drawer, LLC
 I have always had a passion for socks. My Sock Drawer, LLC is just that. A double entendre or wordplay to describe socks that I would keep in My Sock Drawer. The business came about from everyone jokingly wanting my socks, so I sold a few new identical pairs that I kept in My Sock Drawer. Even when I was down bad, and mentally not there, it always made me feel good when I received a compliment on my socks. Therefore, the mission of the company is "To Bring Joy And Happiness With The Creativity Through Socks."  In the future, I would love to be able to give socks to encourage mental health, and donate to charitable organizations including homeless shelters. Everyone deserves a pickmeup. 
 
