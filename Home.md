@@ -55,7 +55,7 @@ I have always had a passion for socks. My Sock Drawer, LLC is just that. A doubl
   - I have a background engineering, but didn't finish college when I was a traditional student.
   - I haven't finished, and have been on and off; so I hope to finish someday, but you never stop learning and building upon skills from before.  
 - Make money from my personal business, [My Sock Drawer, LLC.](mysockdrawerLLC.com), registered with the State of Florida on [SunBiz](https://search.sunbiz.org/Inquiry/corporationsearch/SearchResultDetail?inquirytype=EntityName&directionType=Initial&searchNameOrder=MYSOCKDRAWER%20L250000561400&aggregateId=flal-l25000056140-7a7278b1-c21f-431c-a028-19297c4df8aa&searchTerm=MYSOCKBROKER.COM%20LLC&listNameOrder=MYSOCKBROKERCOM%20L180000918470).
-## Why Socks
+# Why Socks
 Most people don't understand the importance of a good quality sock. Socks provide the protection and comfort for shoes we wear everyday, but also functions to improve foot health, and control moisture from continuous use.
 
 ### Facts About Your Feet
@@ -104,5 +104,23 @@ When you get a gift, you may feel your brain release different chemicals you may
 <Summary>Serotonin is often referred to as a "Happy Chemical" becuase it's involved in regulating mood, feelings of happiness, wellbeing, and calmness amongst others. </Summary>
 <Summary>Oxytocin plays a cruitial role in social interactions - promoting feelings of trust, safety, and connection between individuals.</Summary>
 
-### Tools to use for Search Engine Optimization (SEO) and Ecommerce Management
+# Tools to use for Search Engine Optimization (SEO) and Ecommerce Management
 When deciding some of the tools to use, I want to exhaust all of the free options first. Some of the things I can do is use quick SEO tools that are built in on certain platforms, such as Blogging - which can be access with Shopify. This principle is to be able to take images and backlink to products that I sell. Currently, I am running a campaign on my personal instagram, where I upload a image a day to my story. To be able to better increase engagement, I will be sourcing models and people to upload their fits for a feature. The better images, would be used on the store website as images for people that want to buy items from the company. 
+
+## Currently, I am working on a Blog to improve my search engine optimization for the store website. 
+
+### Key aspects for setting up my Shopify Blog are:
+* Niche Identification: Determining specific topics for my store such as showcasing specific products, potential cases, and areas for the blog to target in different product category.
+* Creating a Content Plan: I will decide which content to create and establish a calendar to consistently publish blogs to engage customers on a regular basis. 
+* Purpose: I want people to understand the goals of the blog, use it interactively to eventually drive SEO by posting their own content - engaging customers, and to showcase products for the My Sock Drawer, LLC. store website. 
+
+### Details for Search Engine Optimization Principles:
+* Keyword Research: I will be incorporating relevant keywords in the blog to improve search engine rankings.
+* Linking: I will be making use for internal and external linking to relevant pages within the store, and other webpages outside to generate traffic and enhance credibility as well as context. 
+* I will be building metric and website architecture to improve crawl efficiency and improve link equity amongst the website. 
+
+### Improving Link Equity:
+* I will be improving link equity to be able to have a higher ranking.
+* If I link from pages with higher authority, such as the company's socks in which I am selling, I will have a higher rating of authority.
+* This will also make sure that a lot of the content not only includes fashion, but relevancy to certain topics and products. I will be able to produce websites from the source company's, demonstrating genuine and authenticity of the product - as well as show competitive nature of product pricing. 
+* Improving quality of the link will allow me to have higher relevancy of the search engine, instead of producing dead or low relevant pages. 
